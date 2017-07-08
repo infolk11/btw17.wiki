@@ -16,7 +16,7 @@ Folgendes Namensschema gilt für die Datenbanken:
 für die Bundestagswahl würde das Schema dementsprechend lauten:
 `_wp_BTW_DE_17`
 für die Landtagswahl 2019 in Brandenburg wäre es:
-`_wp_LTW_BB_17`
+`_wp_LTW_BB_19`
 
 # Fragen
 Falls noch etwas unklar ist oder Anomalien auftreten, wendet euch bitte an mich.
