@@ -33,3 +33,5 @@ KandidatUndParteiOrderByKandidatAscListe = Name, Vorname und Partei aller Direkt
 ParteiUndKandidatOrderByParteiAscListe = Partei, Name und Vorname aller Direktkandidaten alphabetisch geordnet nach Parteibezeichnung   
 
 PlätzeBestimmterParteiFürNeuruppinAlsBundestag = Parteibezeichnung und Plätze einer Partei im "Neuruppiner Bundestag" abgefragt mit P_ID als @x
+
+DatenbankenListe = Liste alle verfügbaren Datenbanken
