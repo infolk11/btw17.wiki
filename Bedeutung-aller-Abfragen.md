@@ -1,6 +1,6 @@
-ErststimmeKandidatListe = Name, Vorname und Stimmen für alle Direktkandidaten sortiert nach Stimmenzahl   
+ErststimmeKandidatListe = Name, Vorname, Stimmen für alle Direktkandidaten und Farbe sortiert nach Stimmenzahl   
 
-BestimmteErststimmeKandidat = Name, Vorname und Stimmen für einen Direktkandidaten abgefragt mit D_ID als @d   
+BestimmteErststimmeKandidat = Name, Vorname, Stimmen für einen Direktkandidaten und Farbe abgefragt mit D_ID als @d   
  
 ZweitstimmeParteiListe = Bezeichnung und Stimmen für alle Parteien sortiert nach Stimmenzahl    
 
@@ -10,7 +10,7 @@ BestimmteStimmenDirektkandidatWahllokal = Stimmen eines Direktkandidats in einem
 
 BestimmteStimmenParteiWahllokal = Stimmen einer Partei in einem Wahllokal abgefragt mit P_ID / W_ID als @p / @w   
 
-BestimmterDirektkandidat = Name und Vorname eines Direktkandidats abgefragt mit D_ID als @d   
+BestimmterDirektkandidat = Name, Vorname und Farbe eines Direktkandidats abgefragt mit D_ID als @d   
 
 BestimmtePartei = Bezeichnung, Farbe und Listenplätze einer Partei abgefragt mit P_ID als @p   
 
@@ -22,7 +22,7 @@ BestimmteParteiUndKandidat = Name, Vorname und Partei eines Direktkandidats abge
 
 ParteiListe = P_ID, Bezeichnung, Farbe und Listenplätze aller Parteien   
 
-KandidatListe = D_ID, Name und Vorname aller Direktkandidaten   
+KandidatListe = D_ID, Name, Vorname und Farbe aller Direktkandidaten   
 
 WahllokalListe = W_ID, Bezeichnung, PLZ, Straße, Wahlberechtigte, Wahlbeteiligung und Einzelwahlbeteiligung aller Wahllokale   
 
