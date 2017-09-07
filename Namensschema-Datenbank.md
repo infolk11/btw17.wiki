@@ -5,7 +5,7 @@ Folgendes Namensschema gilt für die Datenbanken:
 
 * **%LAND_KÜRZEL%** = Der offizielle Kürzel des Landes, bzw. Bundeslandes, bzw. Kreises, ... 
 
-* **%JAHR%** = Das Jahr, in dem die Wahl stattfindet.
+* **%JAHR%** = Das Jahr, in dem die Wahl stattfindet - vollständig ausgeschrieben.
 
 * **_wp** = Ein Präfix, welches verdeutlicht, dass diese Datenbank zu unserem Programm gehört.
 
